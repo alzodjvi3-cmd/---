@@ -1,0 +1,7 @@
+{
+  "name": "Saudi Vision Tourism - اكتشف السعودية",
+  "description": "A comprehensive Saudi tourism platform that categorizes destinations, hotels, and restaurants based on your budget: Economic, Deluxe, or Luxury.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
