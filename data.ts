@@ -2,96 +2,127 @@
 import { BudgetLevel, Category, Place, Region } from './types';
 
 export const regions: Region[] = [
-  { 
-    id: 'riyadh', 
-    name: 'الرياض', 
-    nameEn: 'Riyadh', 
-    description: 'قلب المملكة النابض وعاصمتها التاريخية والحديثة، حيث تلتقي ناطحات السحاب بالعراقة.', 
-    descriptionEn: 'The beating heart of the Kingdom, its historical and modern capital.',
-    image: 'https://images.unsplash.com/photo-1586717791821-3f44a563cc4c?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 24.7136, lng: 46.6753 } 
-  },
-  { 
-    id: 'jeddah', 
-    name: 'جدة', 
-    nameEn: 'Jeddah', 
-    description: 'عروس البحر الأحمر وبوابة مكة المكرمة، تشتهر بكورنيشها الساحر ومنطقتها التاريخية.', 
-    descriptionEn: 'The Bride of the Red Sea and the gateway to Makkah.',
-    image: 'https://images.unsplash.com/photo-1594911776323-968603780a9d?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 21.5433, lng: 39.1728 } 
-  },
-  { 
-    id: 'alula', 
-    name: 'العلا', 
-    nameEn: 'AlUla', 
-    description: 'متحف مفتوح وتاريخ يمتد لآلاف السنين، موطن صخرة الفيل والمناظر الطبيعية الخلابة.', 
-    descriptionEn: 'An open museum with history spanning thousands of years.',
-    image: 'https://images.unsplash.com/photo-1614531341773-3bff8b7cb3fc?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 26.6200, lng: 37.9200 } 
-  },
-  { 
-    id: 'tabuk', 
-    name: 'تبوك', 
-    nameEn: 'Tabuk', 
-    description: 'بوابة الشمال، حيث الجبال المغطاة بالثلوج شتاءً والشواطئ الفيروزية صيفاً في نيوم.', 
-    descriptionEn: 'The gateway to the North, featuring snow-capped mountains and turquoise beaches.',
-    image: 'https://images.unsplash.com/photo-1634994262168-96f306894098?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 28.3835, lng: 36.5662 },
-    isHiddenGem: true
-  },
-  { 
-    id: 'asir', 
-    name: 'عسير (أبها)', 
-    nameEn: 'Asir (Abha)', 
-    description: 'مدينة الضباب وعاصمة السياحة، تتميز بالجاكارندا والقرى التراثية المعلقة.', 
-    descriptionEn: 'The city of fog and tourism capital, famous for Jacaranda trees.',
-    image: 'https://images.unsplash.com/photo-1634563811804-039c632616f9?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 18.2164, lng: 42.5053 } 
-  },
-  { 
-    id: 'ahsa', 
-    name: 'الأحساء', 
-    nameEn: 'Al Ahsa', 
-    description: 'أكبر واحة نخيل في العالم، تجمع بين التاريخ الزراعي والكهوف الجبلية العجيبة.', 
-    descriptionEn: 'The largest palm oasis in the world, combining history and caves.',
-    image: 'https://images.unsplash.com/photo-1590494326577-44026601f057?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 25.3833, lng: 49.5833 },
-    isHiddenGem: true
-  },
-  { 
-    id: 'jazan', 
-    name: 'جازان', 
-    nameEn: 'Jazan', 
-    description: 'لؤلؤة الجنوب وبوابة جزر فرسان، غنية بالثقافة والمدرجات الزراعية المذهلة.', 
-    descriptionEn: 'The pearl of the South and gateway to Farasan Islands.',
-    image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 16.8892, lng: 42.5511 },
-    isHiddenGem: true
-  },
-  { 
-    id: 'makkah', 
-    name: 'مكة المكرمة', 
-    nameEn: 'Makkah', 
-    description: 'أطهر بقاع الأرض ووجهة المسلمين من كل أنحاء العالم.', 
-    descriptionEn: 'The holiest site in Islam and destination for Muslims worldwide.',
-    image: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 21.3891, lng: 39.8579 } 
-  },
-  { 
-    id: 'medina', 
-    name: 'المدينة المنورة', 
-    nameEn: 'Medina', 
-    description: 'طيبة الطيبة، مدينة الرسول ﷺ ودار الإيمان والطمأنينة.', 
-    descriptionEn: 'The radiant city, home of the Prophet ﷺ.',
-    image: 'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=1200', 
-    coordinates: { lat: 24.5247, lng: 39.5692 } 
-  }
+  { id: 'riyadh', name: 'منطقة الرياض', nameEn: 'Riyadh Region', description: 'العاصمة النابضة بالحياة ومزيج بين نجد العريقة والمستقبل.', descriptionEn: 'The vibrant capital and a blend of ancient Najd and the future.', image: 'https://images.unsplash.com/photo-1586717791821-3f44a563cc4c?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 24.7136, lng: 46.6753 } },
+  { id: 'makkah', name: 'منطقة مكة المكرمة', nameEn: 'Makkah Region', description: 'أطهر البقاع، جدة عروس البحر، الطائف مدينة الورد والقنفذة الساحلية.', descriptionEn: 'The holiest land, Jeddah the bride of the sea, Taif city of roses, and coastal Qunfudhah.', image: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 21.3891, lng: 39.8579 } },
+  { id: 'medina', name: 'منطقة المدينة المنورة', nameEn: 'Medina Region', description: 'طيبة الطيبة، تاريخ العلا الساحر، ولؤلؤة البحر ينبع.', descriptionEn: 'The radiant city, AlUla\'s enchanting history, and Yanbu the pearl of the sea.', image: 'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 24.5247, lng: 39.5692 } },
+  { id: 'eastern', name: 'المنطقة الشرقية', nameEn: 'Eastern Province', description: 'شواطئ الخليج في الدمام والخبر، وواحات النخيل بالأحساء.', descriptionEn: 'Gulf beaches in Dammam and Khobar, and palm oases in Al-Ahsa.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 26.4207, lng: 50.0888 } },
+  { id: 'asir', name: 'منطقة عسير', nameEn: 'Asir Region', description: 'عاصمة الضباب والمصيف الأول بمرتفعاتها الخضراء في أبها.', descriptionEn: 'The fog capital and the premier summer destination in Abha.', image: 'https://images.unsplash.com/photo-1634563811804-039c632616f9?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 18.2164, lng: 42.5053 } },
+  { id: 'tabuk', name: 'منطقة تبوك', nameEn: 'Tabuk Region', description: 'بوابة الشمال، وادي الديسة، ونيوم المستقبل.', descriptionEn: 'The northern gateway, Wadi Al-Disah, and NEOM of the future.', image: 'https://images.unsplash.com/photo-1634994262168-96f306894098?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 28.3835, lng: 36.5662 } },
+  { id: 'hail', name: 'منطقة حائل', nameEn: 'Hail Region', description: 'أرض الكرم وعاصمة الجبال والمغامرات الصحراوية.', descriptionEn: 'The land of generosity and the capital of mountains and desert adventures.', image: 'https://images.unsplash.com/photo-1621349141042-32a24683057e?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 27.5219, lng: 41.6961 } },
+  { id: 'qassim', name: 'منطقة القصيم', nameEn: 'Al-Qassim Region', description: 'سلة الغذاء، النخيل، وعاصمة التمور ببريدة.', descriptionEn: 'The food basket, palms, and dates capital in Buraidah.', image: 'https://images.unsplash.com/photo-1605648873491-9e7f41595185?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 26.3260, lng: 43.9749 } },
+  { id: 'jazan', name: 'منطقة جازان', nameEn: 'Jazan Region', description: 'جزر فرسان الفيروزية وجبال فيفا الخضراء.', descriptionEn: 'Turquoise Farasan Islands and green Fayfa mountains.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 16.8892, lng: 42.5511 } },
+  { id: 'najran', name: 'منطقة نجران', nameEn: 'Najran Region', description: 'تاريخ الأخدود والبيوت الطينية والقلاع الأثرية.', descriptionEn: 'History of Al-Ukhdud, mud houses, and ancient castles.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 17.4933, lng: 44.1322 } },
+  { id: 'bahah', name: 'منطقة الباحة', nameEn: 'Al-Bahah Region', description: 'لؤلؤة الجبال، غابة رغدان، وقرية ذي عين.', descriptionEn: 'The pearl of the mountains, Raghadan forest, and Zee Ain village.', image: 'https://images.unsplash.com/photo-1582234032483-0599c9ca3356?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 20.0129, lng: 41.4677 } },
+  { id: 'jouf', name: 'منطقة الجوف', nameEn: 'Al-Jouf Region', description: 'واحة الزيتون، قلعة زعبل، وتاريخ الشمال العريق بسكاكا.', descriptionEn: 'Olive oasis, Zabal castle, and ancient northern history in Sakaka.', image: 'https://images.unsplash.com/photo-1590494326577-44026601f057?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 29.9539, lng: 40.2097 } },
+  { id: 'northern', name: 'الحدود الشمالية', nameEn: 'Northern Borders', description: 'عرعر الحديثة، السهول الفسيحة، وقرية لينة التاريخية.', descriptionEn: 'Modern Arar, vast plains, and historic Lina village.', image: 'https://images.unsplash.com/photo-1551041777-ed071d335f0b?auto=format&fit=crop&q=80&w=1200', coordinates: { lat: 30.9753, lng: 41.0381 } }
 ];
 
 export const places: Place[] = [
-  // Sample places for various regions
-  { id: 'r1', name: 'برج المملكة', description: 'منصة مشاهدة رائعة ومركز تسوق فاخر.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 4.8, location: 'الرياض' },
-  { id: 'r2', name: 'القرية النجدية', description: 'أكل شعبي أصيل في أجواء تراثية.', image: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'الرياض' },
-  { id: 'j1', name: 'البلد', description: 'جدة التاريخية المسجلة في اليونسكو.', image: 'https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'جدة' },
-  { id: 't1', name: 'وادي الديسة', description: 'عجيبة طبيعية في قلب جبال تبوك.', image: 'https://images.unsplash.com/photo-1634994262168-96f306894098?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 5.0, location: 'تبوك' }
+  // --- RIYADH (1) ---
+  { id: 'r_s1', regionId: 'riyadh', name: 'برج المملكة (Kingdom Centre)', description: 'رمز الرياض ومركز تسوق فخم مع إطلالة بانورامية مذهلة من جسر المشاهدة.', image: 'https://images.unsplash.com/photo-1586717791821-3f44a563cc4c?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 4.8, location: 'طريق الملك فهد' },
+  { id: 'r_s2', regionId: 'riyadh', name: 'الدرعية التاريخية', description: 'موقع تراث عالمي وجوهرة المملكة ومنشأ الدولة السعودية الأولى.', image: 'https://images.unsplash.com/photo-1614030424754-24d6279930f1?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.LUXURY, rating: 5.0, location: 'الدرعية' },
+  { id: 'r_s3', regionId: 'riyadh', name: 'ڤيا الرياض (VIA Riyadh)', description: 'وجهة فاخرة للتسوق والترفيه والسينما والمطاعم العالمية.', image: 'https://images.unsplash.com/photo-1590494326577-44026601f057?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.LUXURY, rating: 4.9, location: 'الرياض' },
+  { id: 'r_s4', regionId: 'riyadh', name: 'حديقة الوطن / الرياض جرين', description: 'مساحات خضراء هائلة ومعلم سياحي عائلي بامتياز.', image: 'https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.5, location: 'وسط الرياض' },
+  
+  { id: 'r_res1', regionId: 'riyadh', name: 'Nozomi Riyadh', description: 'مطعم ياباني فاخر يقدم تجربة طعام استثنائية.', image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.LUXURY, rating: 4.9, location: 'العليا' },
+  { id: 'r_res2', regionId: 'riyadh', name: 'Al Orjouan', description: 'بوفيه عالمي راقٍ يقع في فندق الريتز كارلتون.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.DELUXE, rating: 4.7, location: 'الريتز كارلتون' },
+  { id: 'r_res3', regionId: 'riyadh', name: 'مطعم البيك', description: 'أشهر مطعم وجبات سريعة سعودي، خيار اقتصادي ومحبوب.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'فروع متعددة' },
+
+  { id: 'r_ent1', regionId: 'riyadh', name: 'عالم سفوري لاند', description: 'مدينة ألعاب عائلية متكاملة داخل المولات الكبرى.', image: 'https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&q=80&w=800', category: Category.ENTERTAINMENT, budget: BudgetLevel.ECONOMIC, rating: 4.3, location: 'الربوة' },
+  { id: 'r_ent2', regionId: 'riyadh', name: 'بوليفارد الرياض', description: 'أضخم منطقة ترفيهية تضم مطاعم وسينما ومسارح فعاليات.', image: 'https://images.unsplash.com/photo-1586717791821-3f44a563cc4c?auto=format&fit=crop&q=80&w=800', category: Category.ENTERTAINMENT, budget: BudgetLevel.DELUXE, rating: 4.9, location: 'حطين' },
+
+  { id: 'r_h1', regionId: 'riyadh', name: 'The Ritz-Carlton Riyadh', description: 'قصر من الفخامة والضيافة الملكية في قلب العاصمة.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 5.0, location: 'طريق مكة' },
+  { id: 'r_h2', regionId: 'riyadh', name: 'Four Seasons Riyadh', description: 'فخامة عالمية في برج المملكة مع إطلالات خلابة.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.9, location: 'برج المملكة' },
+  { id: 'r_h3', regionId: 'riyadh', name: 'Radisson Blu Hotel', description: 'فندق عصري بخدمات ممتازة وموقع استراتيجي.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.DELUXE, rating: 4.5, location: 'الوزارات' },
+  { id: 'r_h4', regionId: 'riyadh', name: 'Ibis Riyadh Olaya', description: 'خيار اقتصادي ذكي في قلب منطقة الأعمال بالعليا.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.ECONOMIC, rating: 4.1, location: 'العليا' },
+
+  // --- JEDDAH (2) ---
+  { id: 'j_s1', regionId: 'makkah', name: 'كورنيش جدة', description: 'أجمل ممشى بحري على البحر الأحمر مع نوافير ومناطق جلوس.', image: 'https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'جدة - الواجهة البحرية' },
+  { id: 'j_s2', regionId: 'makkah', name: 'جدة التاريخية (البلد)', description: 'تراث عالمي يتميز بالمباني الحجازية القديمة (الرواشين) والأسواق.', image: 'https://images.unsplash.com/photo-1589412225272-a0956976939e?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'البلد' },
+  { id: 'j_s3', regionId: 'makkah', name: 'رد سي مول (Red Sea Mall)', description: 'أحد أكبر المولات ويضم مطاعم وألعاب وسينما.', image: 'https://images.unsplash.com/photo-1590494326577-44026601f057?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 4.7, location: 'طريق الملك' },
+  
+  { id: 'j_res1', regionId: 'makkah', name: 'Pierchic Jeddah', description: 'تجربة طعام بحرية فاخرة جداً على البحر الأحمر.', image: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.LUXURY, rating: 4.8, location: 'جدة' },
+  { id: 'j_res2', regionId: 'makkah', name: 'Texas Roadhouse', description: 'ستيك هاوس شهير بخدمة ممتازة وأجواء عائلية.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.DELUXE, rating: 4.6, location: 'رد سي مول' },
+  { id: 'j_res3', regionId: 'makkah', name: 'البيك (Al Baik)', description: 'الوجبة المفضلة لزوار جدة، جودة وسعر اقتصادي.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'فروع متعددة' },
+
+  { id: 'j_h1', regionId: 'makkah', name: 'Rosewood Jeddah', description: 'فخامة كلاسيكية وخدمة شخصية راقية على الكورنيش.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 5.0, location: 'الشاطئ' },
+  { id: 'j_h2', regionId: 'makkah', name: 'The Jeddah EDITION', description: 'تصميم عصري وجريء في أحد أحدث فنادق جدة الفاخرة.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.9, location: 'مارينا اليخوت' },
+  { id: 'j_h3', regionId: 'makkah', name: 'Holiday Inn Jeddah', description: 'خيار مريح ومثالي للعائلات بأسعار متوسطة.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.DELUXE, rating: 4.2, location: 'جدة' },
+
+  // --- MAKKAH (3) ---
+  { id: 'm_s1', regionId: 'makkah', name: 'المسجد الحرام والكعبة', description: 'أطهر البقاع وقبلة المسلمين، الوجهة الروحانية الأولى.', image: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 5.0, location: 'مكة' },
+  { id: 'm_s2', regionId: 'makkah', name: 'برج ساعة مكة', description: 'أطول برج ساعة في العالم ومعلم مكة البارز.', image: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 4.9, location: 'مكة' },
+  { id: 'm_s3', regionId: 'makkah', name: 'جبل النور / غار حراء', description: 'تجربة روحانية وتاريخية في موقع نزول الوحي.', image: 'https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'مكة' },
+
+  { id: 'm_res1', regionId: 'makkah', name: 'شاورما أبو علي', description: 'أحد أشهر خيارات الوجبات السريعة الشعبية في مكة.', image: 'https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&q=80&w=800', category: Category.RESTAURANTS, budget: BudgetLevel.ECONOMIC, rating: 4.4, location: 'العزيزية' },
+  { id: 'm_h1', regionId: 'makkah', name: 'فندق أجياد الماسية', description: 'إقامة مريحة بمستوى 5 نجوم بالقرب من ساحات الحرم.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.DELUXE, rating: 4.5, location: 'أجياد' },
+
+  // --- MEDINA (4) ---
+  { id: 'md_s1', regionId: 'medina', name: 'المسجد النبوي', description: 'ثاني الحرمين الشريفين، وجهة السكينة والطمأنينة.', image: 'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 5.0, location: 'المدينة' },
+  { id: 'md_s2', regionId: 'medina', name: 'مسجد قباء', description: 'أول مسجد أسس في الإسلام، معلم تاريخي وروحاني.', image: 'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'المدينة' },
+  { id: 'md_s3', regionId: 'medina', name: 'جبل أحد', description: 'معلم تاريخي شهد غزوة أحد الشهيرة.', image: 'https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'المدينة' },
+
+  // --- ALULA (5) ---
+  { id: 'al_s1', regionId: 'medina', name: 'الحجر (Hegra)', description: 'موقع تراث عالمي يضم مقابر منحوتة في الصخور من حضارة الأنباط.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 5.0, location: 'العلا' },
+  { id: 'al_s2', regionId: 'medina', name: 'صخرة الفيل', description: 'تكوين صخري طبيعي مذهل يشبه الفيل وسط رمال الصحراء.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'العلا' },
+  { id: 'al_s3', regionId: 'medina', name: 'مارايا (Maraya)', description: 'أكبر مبنى مرايا في العالم، قاعة زجاجية بديعة تعكس الجمال.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.LUXURY, rating: 4.9, location: 'وادي عشار' },
+  
+  { id: 'al_h1', regionId: 'medina', name: 'Banyan Tree AlUla', description: 'منتجع فخم يوفر خصوصية تامة وسط جبال العلا الساحرة.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 5.0, location: 'العلا' },
+  { id: 'al_h2', regionId: 'medina', name: 'Habitas AlUla', description: 'منتجع مستدام يركز على التجارب الثقافية والطبيعة.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.8, location: 'العلا' },
+  { id: 'al_h3', regionId: 'medina', name: 'AlUla Camp', description: 'تجربة تخييم تقليدية مريحة بأسعار مناسبة.', image: 'https://images.unsplash.com/photo-1620332372374-f108c53d2e03?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.ECONOMIC, rating: 4.4, location: 'العلا' },
+
+  // --- DAMMAM / KHOBAR (6) ---
+  { id: 'e_s1', regionId: 'eastern', name: 'كورنيش الدمام', description: 'ممشى طويل يطل على الخليج العربي مع مناطق ترفيهية خضراء.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'الدمام' },
+  { id: 'e_s2', regionId: 'eastern', name: 'بحيرة مدن', description: 'أكبر بحيرة صناعية مطورة للمشي والأنشطة العائلية.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.6, location: 'الدمام' },
+  { id: 'e_s3', regionId: 'eastern', name: 'شاطئ هاف مون باي', description: 'شاطئ نصف القمر الشهير لممارسة السباحة والرياضات المائية.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'الخبر' },
+
+  // --- ABHA (7) ---
+  { id: 'a_s1', regionId: 'asir', name: 'جبال السودة', description: 'أعلى قمة في المملكة، طبيعة جبلية ساحرة مع ضباب كثيف.', image: 'https://images.unsplash.com/photo-1634563811804-039c632616f9?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'أبها' },
+  { id: 'a_s2', regionId: 'asir', name: 'تلفريك أبها', description: 'رحلة جوية توفر مناظر خلابة للمنحدرات الجبلية والقرى التراثية.', image: 'https://images.unsplash.com/photo-1634563811804-039c632616f9?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.DELUXE, rating: 4.8, location: 'أبها' },
+
+  // --- TAIF (8) ---
+  { id: 'tf_s1', regionId: 'makkah', name: 'جبل الهدا', description: 'إطلالات خلابة وطريق جبلي ملتف مع تلفريك الهدا الشهير.', image: 'https://images.unsplash.com/photo-1582234032483-0599c9ca3356?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'الهدا' },
+  { id: 'tf_s2', regionId: 'makkah', name: 'قصر شبرا', description: 'معلم تاريخي بارز يعكس العمارة الحجازية القديمة والجمال التراثي.', image: 'https://images.unsplash.com/photo-1582234032483-0599c9ca3356?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.5, location: 'الطائف' },
+  { id: 'tf_ent1', regionId: 'makkah', name: 'منتزه الردف', description: 'من أجمل حدائق الطائف مع نوافير راقصة ومساحات للمشي.', image: 'https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&q=80&w=800', category: Category.ENTERTAINMENT, budget: BudgetLevel.ECONOMIC, rating: 4.6, location: 'الطائف' },
+  { id: 'tf_h1', regionId: 'makkah', name: 'InterContinental Taif', description: 'عنوان الفخامة في مدينة الورد، خدمة ومرافق عالمية.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.8, location: 'الطائف' },
+
+  // --- HAIL (9) ---
+  { id: 'h_s1', regionId: 'hail', name: 'جبال أجا وسلمى', description: 'طبيعة جبلية مذهلة وتشكيلات صخرية ومواقع للمشي.', image: 'https://images.unsplash.com/photo-1621349141042-32a24683057e?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'حائل' },
+  { id: 'h_s2', regionId: 'hail', name: 'قلعة أعيرف', description: 'قلعة تاريخية مبنية من الطين والحجر تطل على كامل المدينة.', image: 'https://images.unsplash.com/photo-1621349141042-32a24683057e?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'حائل' },
+  { id: 'h_h1', regionId: 'hail', name: 'Golden Tulip Hail', description: 'أحد أفضل الفنادق الفاخرة في منطقة حائل.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.5, location: 'حائل' },
+
+  // --- NAJRAN (10) ---
+  { id: 'nj_s1', regionId: 'najran', name: 'موقع الأخدود الأثري', description: 'موقع تاريخي عريق يضم نقوشاً أثرية وقصصاً من الماضي البعيد.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'نجران' },
+  { id: 'nj_h1', regionId: 'najran', name: 'Park Inn by Radisson Najran', description: 'إقامة عصرية مريحة بخدمات متوسطة ممتازة.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.DELUXE, rating: 4.4, location: 'نجران' },
+
+  // --- YANBU (11) ---
+  { id: 'y_s1', regionId: 'medina', name: 'كورنيش ينبع', description: 'لؤلؤة البحر الأحمر، كورنيش هادئ وحدائق منظمة.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'ينبع الصناعية' },
+  { id: 'y_h1', regionId: 'medina', name: 'Novotel Yanbu', description: 'فندق فاخر بتصميم عصري وإطلالات بحرية.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.6, location: 'ينبع' },
+
+  // --- JAZAN (12) ---
+  { id: 'jz_s1', regionId: 'jazan', name: 'جزر فرسان', description: 'جنة طبيعية تضم شواطئ فيروزية وحياة بحرية نادرة.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 5.0, location: 'فرسان' },
+  { id: 'jz_s2', regionId: 'jazan', name: 'جبال فيفا', description: 'المدرجات الخضراء والجو المعتدل في الجنوب.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'فيفا' },
+
+  // --- BURAIDAH / QASSIM (13) ---
+  { id: 'q_s1', regionId: 'qassim', name: 'مهرجان التمور', description: 'أكبر سوق للتمور في العالم بأجواء تراثية وتجارية.', image: 'https://images.unsplash.com/photo-1605648873491-9e7f41595185?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.9, location: 'بريدة' },
+  { id: 'q_h1', regionId: 'qassim', name: 'Mövenpick Hotel Qassim', description: 'الفندق الأفخم في المنطقة مع خدمات ضيافة عالمية.', image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800', category: Category.HOTELS, budget: BudgetLevel.LUXURY, rating: 4.7, location: 'بريدة' },
+
+  // --- TABUK ---
+  { id: 'tb_s1', regionId: 'tabuk', name: 'وادي الديسة', description: 'وجهة طبيعية خيالية تجمع بين الجبال الحمراء والمياه العذبة.', image: 'https://images.unsplash.com/photo-1634994262168-96f306894098?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 5.0, location: 'تبوك' },
+  { id: 'tb_s2', regionId: 'tabuk', name: 'قلعة تبوك', description: 'قلعة تاريخية من القرن 16 وتعد حالياً متحفاً جذاباً.', image: 'https://images.unsplash.com/photo-1634994262168-96f306894098?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.6, location: 'تبوك' },
+
+  // --- SAKAKA (JOUF) ---
+  { id: 'sk_s1', regionId: 'jouf', name: 'قلعة زعبل', description: 'قلعة تاريخية شامخة وسط الجبال تطل على مدينة سكاكا.', image: 'https://images.unsplash.com/photo-1590494326577-44026601f057?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.7, location: 'سكاكا' },
+
+  // --- ARAR (NORTHERN BORDERS) ---
+  { id: 'nb_s1', regionId: 'northern', name: 'أجواء مدينة عرعر', description: 'مدينة حديثة محاطة بصحراء واسعة ومناظر طبيعية خلابة.', image: 'https://images.unsplash.com/photo-1551041777-ed071d335f0b?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.5, location: 'عرعر' },
+
+  // --- BAHAH ---
+  { id: 'b_s1', regionId: 'bahah', name: 'غابة رغدان', description: 'غابة طبيعية ساحرة تشتهر بالشلالات والضباب والأجواء العائلية.', image: 'https://images.unsplash.com/photo-1582234032483-0599c9ca3356?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'الباحة' },
+
+  // --- QUNFUDHAH (MAKKAH REGION) ---
+  { id: 'qf_s1', regionId: 'makkah', name: 'سواحل القنفذة', description: 'رمال نظيفة ومنتجعات شاطئية ممتدة على البحر الأحمر.', image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.6, location: 'القنفذة' },
+
+  // --- AHSA (EASTERN REGION) ---
+  { id: 'ah_s1', regionId: 'eastern', name: 'جبل القارة', description: 'جبل مذهل ضمن واحة الأحساء العالمية يتميز بكهوفه وتشكيلاته.', image: 'https://images.unsplash.com/photo-1582730147924-d92b4db096bc?auto=format&fit=crop&q=80&w=800', category: Category.SIGHTS, budget: BudgetLevel.ECONOMIC, rating: 4.8, location: 'الأحساء' }
 ];

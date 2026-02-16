@@ -13,9 +13,11 @@ export enum Category {
 }
 
 export type Language = 'ar' | 'en';
+export type Theme = 'light' | 'dark';
 
 export interface Place {
   id: string;
+  regionId: string; // Added to strictly link to a region
   name: string;
   description: string;
   image: string;
